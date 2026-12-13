@@ -1,2 +1,4 @@
 # Amplify upload bundles
 *.zip
+
+.vercel
